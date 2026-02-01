@@ -1,0 +1,12 @@
+Gera a migration com base nas entidades
+
+npx npm run typeorm -- migration:generate -d src/database/AppDataSource.ts src/database/migrations/pwd-migration 
+
+// (npm run typeorm -> está dentro do package.json/scripts) -- gera a migração -d [caminho do datasource] + [caminho de onde ficará a migração nova]
+
+-------------------------------------
+Envia a migration
+
+npx npm run typeorm -- migration:run -d src/database/AppDataSource.ts
+
+// Envia a migração e atualiza o banco de dados -- [caminho do datasource]
